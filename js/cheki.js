@@ -149,14 +149,14 @@ document.addEventListener("DOMContentLoaded", () => {
                     const member = chekiMembers.find(m => m.id === id);
                     memberArr.push(`${member.name} (x${qty})`);
                     totalQty += qty;
-                    totalHarga += (qty * 25000);
+                    totalHarga += (qty * 30000);
                 }
                 memberListStr = memberArr.join(", ");
             } else if (tipe === "Group") {
                 jenisChekiVal = "-";
                 memberListStr = "Group Cheki";
                 totalQty = groupQty;
-                totalHarga = groupQty * 35000;
+                totalHarga = groupQty * 40000;
             }
 
             // --- PROSES UBAH GAMBAR JADI TEKS & KIRIM DATA ---
