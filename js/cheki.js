@@ -293,7 +293,7 @@ function updateSummaryUI() {
 
         for (const [id, qty] of Object.entries(cart)) {
             const member = chekiMembers.find(m => m.id === id);
-            const subtotal = qty * 25000;
+            const subtotal = qty * 30000;
             totalPrice += subtotal;
 
             listContainer.innerHTML += `
@@ -305,7 +305,7 @@ function updateSummaryUI() {
         }
     } 
     else if (tipe === "Group") {
-        const subtotal = groupQty * 35000;
+        const subtotal = groupQty * 40000;
         totalPrice = subtotal;
         
         listContainer.innerHTML = `
